@@ -175,10 +175,10 @@ jobs:
           - { group: transcription, title: 'HTTP accounts and production config, transcription' }
     services:
       mailpit:
-        image: axllent/mailpit:v1.27@sha256:e22dce5b36f93c77082e204a3942fb6b283b7896e057458400a4c88344c3df68
+        image: axllent/mailpit:v1.34.1@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
         ports: ['21025:1025', '28025:8025']
       postgres:
-        image: postgres:17-alpine@sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b
+        image: postgres:17.12-alpine@sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0
         env:
           POSTGRES_PASSWORD: fixture-only
           POSTGRES_DB: fixture

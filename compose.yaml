@@ -1,7 +1,7 @@
 name: lightscore-foundation
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:17.12-alpine@sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0
     environment:
       POSTGRES_USER: lightscore
       POSTGRES_PASSWORD: local-only
@@ -14,7 +14,7 @@ services:
       timeout: 5s
       retries: 30
   mailpit:
-    image: axllent/mailpit:v1.27
+    image: axllent/mailpit:v1.34.1@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
     ports: ['127.0.0.1:21025:1025', '127.0.0.1:28025:8025']
   seaweedfs:
     image: chrislusf/seaweedfs:4.06
