@@ -34,8 +34,7 @@ phase plan and progress log live in `docs/PLAN.md`.
 - Domain words: *ensemble*, *ensemble lead*, *music piece*, *member*, *sysadmin* (platform role).
 - Time: instants are `timestamptz` (`timestamp(..., { withTimezone: true })`), business/display
   zone is configured centrally (UTC initially), logs use UTC.
-- Commit in small, descriptive commits on the current working branch. Do not push, do not open
-  PRs, do not rewrite history.
+- Commit in small, descriptive commits on the current working branch. Do not rewrite history.
 - If something is genuinely blocked (missing credential, unclear product decision), record it in
   `docs/PLAN.md` under "Open questions" and continue with the rest.
 
