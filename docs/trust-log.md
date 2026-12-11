@@ -16,3 +16,12 @@
 - Scope: standing permission for patch and minor updates with no breaking changes; applied to this PR's merge.
 - Rule: none (standing permission; proposed as part of R4 in chefs-kitchen PR 52).
 - Link: https://github.com/dasomji/AI-Capella/pull/11
+
+## 2026-12-11 · Merge #12 (engine.io, ws, fast-xml-parser patch/minor, lockfile only) under R1
+
+- Case: security sweep PR #12 refreshes only `package-lock.json`: engine.io 6.6.11 → 6.6.13 (GHSA-v775-f652-7rv6, GHSA-c8pq-854x-25q2), socket.io-adapter 2.5.8 → 2.5.9 with its nested ws 8.21.3 → 8.23.2 (GHSA-37g9-w4hg-h9qr), fast-xml-parser 5.12.0 → 5.12.1 (GHSA-7cfw-w2rf-f3jc) with its builder/naming patch releases. No manifest ranges, overrides, source or configuration change; no deployment exists for this repository.
+- Proposal: audit run 2026-12-11; merge once the required CI is green on the exact head.
+- Decision: rule R1 (dependency PRs, level 3) in the installed register, kitchen release 9d0f05a2ae.
+- Scope: this PR only; squash merge after green required CI on the head carrying this entry.
+- Rule: R1.
+- Link: https://github.com/dasomji/AI-Capella/pull/12
