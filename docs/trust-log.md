@@ -33,3 +33,12 @@
 - Scope: this PR only; squash merge after green CI on the head; an exact revert is covered on failure.
 - Rule: R1.
 - Link: https://github.com/dasomji/AI-Capella/pull/13
+
+## 2026-12-21 · Merge #14 (weekly dependency update) under R1
+
+- Case: weekly dependency PR #14 changes only version entries in the three manifests and lockfiles (better-auth 1.7.31, hono 4.13.27, @hono/node-server 2.1.13, nodemailer, openai, resend, firebase, Vite 8.4.4 and tooling), all minor or patch; `@oxc-project/types` 0.161 → 0.163 is pinned exactly by the rolldown that Vite requires. No migration, configuration or environment change. The browser test "Together two-account sync" timed out once on `fac02aed` at the line that also flaked on #13. `functions/` is not built in CI, so firebase-functions 7.4.1 is untested. Affected: development only today. Undone by an exact revert; nothing deploys on merge.
+- Proposal: audit run 2026-12-21; cross-family consequence check (Claude Opus): agree, covered.
+- Decision: rule R1 (dependency PRs, level 3) in the installed register, kitchen release 9d0f05a2ae.
+- Scope: this PR only; squash merge after green CI on the exact head carrying this entry; an exact revert is covered on failure.
+- Rule: R1.
+- Link: https://github.com/dasomji/AI-Capella/pull/14
