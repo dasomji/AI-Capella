@@ -3,8 +3,9 @@
 AICAP-28 intentionally changed the design after the d96bae9 parity baseline. Comparing new
 screens to that old revision cannot gate these approved decisions. Comparing HEAD with itself
 would only prove fixture repeatability, not detect a regression. The manual
-`test:browser:design-parity` script and its npm entry are therefore retired. Historical captures
-remain outside Git under `/home/dev/.local/state/aicap-design/impl/`.
+`test:browser:design-parity` script and its npm entry are therefore retired. The historical
+captures were kept outside Git and were deleted on 2026-12-27 (Daniel); the d96bae9 baseline and
+the retired script remain in the Git history.
 
 Retained regression coverage checks emitted CSS and React/DOM computed-style parity across
 themes and viewports (`test:browser:design-system`), component forms, keyboard/focus behavior,
