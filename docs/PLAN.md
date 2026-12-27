@@ -1,5 +1,8 @@
 # Production version: phase plan
 
+> Historical progress log. The evidence paths it names under `/tmp/` no longer
+> exist; only the Git history and the PRs remain.
+
 Spec: `docs/spec/AICAP-1.md` (epic) and its children. Working branch: `production-v1`.
 
 ## Scope of this implementation run
@@ -3040,8 +3043,7 @@ the measurements showed. How to run and read the profile, and what costs:
 Medians at x4, software canvas, 20 s: dense eight-voice roll 8.4 -> 14.7 frames per second,
 longest frame 450 -> 150 ms, Play to the first moving frame 1083 -> 138 ms; with gel notes
 1.1 -> 31; sheet view 10 -> 17, frames over 100 ms 56 -> 1; sung voice: audio stalls 6 -> 0.
-Evidence, pixel comparisons and the report are outside git under
-`/home/dev/.local/state/aicap-design/impl/aicap-32/`.
+Evidence, pixel comparisons and the report were kept outside git and no longer exist.
 
 Visible differences, all in the sheet view: barlines, ruler ticks and the music move on whole
 device pixels; a beam group entering at the right edge is drawn as engraved from the start
